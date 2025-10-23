@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contacto - Refranero IA</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#df8f20",
+              "background-light": "#f8f7f6",
+              "background-dark": "#211a11",
+            },
+            fontFamily: {
+              "display": ["Newsreader"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .form-input-line {
+            border: 0;
+            border-bottom: 1px solid #e5e1dc;
+            background-color: transparent;
+            border-radius: 0;
+            padding-left: 0.25rem;
+            padding-right: 0.25rem;
+            transition: border-color 0.3s ease;
+        }
+        .form-input-line:focus {
+            --tw-ring-opacity: 0;
+            border-bottom-color: #df8f20;
+        }
+        .ruled-textarea {
+            background-image: linear-gradient(to bottom, #e5e1dc 1px, transparent 1px);
+            background-size: 100% 1.75rem;
+            line-height: 1.75rem;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#171511] dark:text-background-light antialiased">
+<div class="relative flex min-h-screen w-full flex-col items-center justify-center p-4" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAWkDGc_TPAbMHdS8Nk9a4JaVwV44cZgWC4H5qrBvlK7obxZ2VX0lEMyKIFfcOlhC8nDMA6LRpXNZQuNdJbIZV-eIQGRSHG5ZLqwiUxNJj0SqRYfwIZBSG3A_2ZJgW23wnYBipOpvP3XWHLoxLWDwG0uw1Ymvcd6Jl9NV5GxiCEIBpp_kcHl3jHdS_gubh5f4JJeIJm8V2oBeElNTSLGsUOj34j3XVq1VE9TuXa9FmaXa445NnCBfzAoXuhXGkSrWnhrxLTjqNfkP0'); background-size: cover; background-position: center;">
+<div class="absolute inset-0 bg-background-dark/50"></div>
+<main class="relative w-full max-w-2xl rounded-xl bg-background-light dark:bg-[#2c2217] shadow-2xl transition-colors duration-300">
+<div class="flex flex-col p-8 sm:p-12">
+<div class="flex flex-col gap-2">
+<h1 class="text-[#171511] dark:text-background-light text-4xl md:text-5xl font-black tracking-tighter font-display">Habla con el Oráculo</h1>
+<p class="text-[#877864] dark:text-[#a1907c] text-base font-normal leading-normal">Tu voz alimenta esta sabiduría. Envíanos tus dudas, sugerencias o colaboraciones.</p>
+</div>
+<form class="mt-10 flex flex-col gap-8">
+<div class="grid grid-cols-1 gap-8 sm:grid-cols-2">
+<label class="flex flex-col flex-1">
+<p class="text-[#171511] dark:text-background-light text-base font-medium leading-normal pb-2">Nombre</p>
+<input class="form-input form-input-line w-full text-[#171511] dark:text-background-light h-12 placeholder:text-[#877864] text-base font-normal leading-normal" placeholder="Tu nombre" type="text" value=""/>
+</label>
+<label class="flex flex-col flex-1">
+<p class="text-[#171511] dark:text-background-light text-base font-medium leading-normal pb-2">Correo</p>
+<input class="form-input form-input-line w-full text-[#171511] dark:text-background-light h-12 placeholder:text-[#877864] text-base font-normal leading-normal" placeholder="tu@correo.com" type="email" value=""/>
+</label>
+</div>
+<div class="grid grid-cols-1 gap-8 sm:grid-cols-2">
+<label class="flex flex-col flex-1">
+<p class="text-[#171511] dark:text-background-light text-base font-medium leading-normal pb-2">Asunto</p>
+<select class="form-input form-input-line w-full text-[#171511] dark:text-background-light h-12 text-base font-normal leading-normal appearance-none bg-no-repeat bg-right" style="background-image: url('data:image/svg+xml,%3csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2724px%27 height=%2724px%27 fill=%27rgb(135,120,100)%27 viewBox=%270 0 256 256%27%3e%3cpath d=%27M215.39,92.94a8,8,0,0,0-11.32,0L128,169.05,51.94,92.94a8,8,0,0,0-11.32,11.32l82.05,82.06a8,8,0,0,0,11.32,0l82.06-82.06A8,8,0,0,0,215.39,92.94Z%27%3e%3c/path%3e%3c/svg%3e');">
+<option value="one">Selecciona un asunto</option>
+<option value="sugerencia">Sugerencia</option>
+<option value="error">Reportar un Error</option>
+<option value="colaboracion">Colaboración</option>
+<option value="otro">Otro</option>
+</select>
+</label>
+<label class="flex flex-col flex-1">
+<p class="text-[#171511] dark:text-background-light text-base font-medium leading-normal pb-2">Método de contacto preferido</p>
+<select class="form-input form-input-line w-full text-[#171511] dark:text-background-light h-12 text-base font-normal leading-normal appearance-none bg-no-repeat bg-right" style="background-image: url('data:image/svg+xml,%3csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2724px%27 height=%2724px%27 fill=%27rgb(135,120,100)%27 viewBox=%270 0 256 256%27%3e%3cpath d=%27M215.39,92.94a8,8,0,0,0-11.32,0L128,169.05,51.94,92.94a8,8,0,0,0-11.32,11.32l82.05,82.06a8,8,0,0,0,11.32,0l82.06-82.06A8,8,0,0,0,215.39,92.94Z%27%3e%3c/path%3e%3c/svg%3e');">
+<option value="">Selecciona un método</option>
+<option value="email">Correo electrónico</option>
+<option value="telefono">Teléfono</option>
+</select>
+</label>
+</div>
+<label class="flex flex-col flex-1">
+<p class="text-[#171511] dark:text-background-light text-base font-medium leading-normal pb-2">Mensaje</p>
+<textarea class="form-input form-input-line w-full resize-none text-[#171511] dark:text-background-light min-h-36 placeholder:text-[#877864] text-base font-normal leading-normal ruled-textarea" placeholder="Escribe tu mensaje..."></textarea>
+</label>
+<button class="w-full sm:w-auto self-start rounded-lg bg-primary px-8 py-3.5 text-base font-bold text-white shadow-lg transition hover:brightness-110 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background-light dark:focus:ring-offset-background-dark" type="submit">
+                        Enviar Mensaje
+                    </button>
+</form>
+<div class="mt-10 flex items-center gap-3 rounded-lg bg-primary/10 p-4">
+<span class="material-symbols-outlined text-primary text-2xl">ink_pen</span>
+<p class="text-sm text-[#877864] dark:text-[#a1907c]">
+                        Gracias. Tu voz alimenta esta sabiduría.
+                    </p>
+</div>
+<div class="mt-12 border-t border-[#e5e1dc] dark:border-[#4d4133] pt-6 text-center">
+<p class="text-sm text-[#877864] dark:text-[#a1907c]">O escríbenos directamente a <a class="text-primary hover:underline" href="mailto:contacto@refranero.int">contacto@refranero.int</a></p>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

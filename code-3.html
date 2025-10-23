@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Iniciar Sesión - Proverbia AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Lato:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+        .form-input:focus {
+            border-color: #df8f20;
+            box-shadow: 0 0 0 1px #df8f20;
+            outline: none;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#df8f20",
+              "background-light": "#f8f7f6",
+              "background-dark": "#211a11",
+              "text-light": "#171511",
+              "text-dark": "#f8f7f6",
+              "subtle-light": "#877864",
+              "subtle-dark": "#a19a8e",
+              "border-light": "#e5e1dc",
+              "border-dark": "#3a3226",
+            },
+            fontFamily: {
+              "display": ["Newsreader", "serif"],
+              "sans": ["Lato", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+</head>
+<body class="flex min-h-screen flex-col bg-background-light dark:bg-background-dark font-sans text-text-light dark:text-text-dark">
+<div class="flex flex-col grow">
+<!-- Header -->
+<header class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="container mx-auto max-w-5xl">
+<div class="flex items-center justify-between whitespace-nowrap border-b border-solid border-border-light dark:border-border-dark px-6 sm:px-10 py-3">
+<div class="flex items-center gap-4 text-text-light dark:text-text-dark">
+<div class="size-5">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-text-light dark:text-text-dark text-lg font-bold font-display tracking-[-0.015em]">Proverbia AI</h2>
+</div>
+<div class="hidden sm:flex flex-1 justify-end gap-8">
+<div class="flex items-center gap-9">
+<a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors" href="#">Generar</a>
+<a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors" href="#">Galería</a>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-text-light text-sm font-bold leading-normal tracking-[0.015em] hover:brightness-110 transition-all">
+<span class="truncate">Registrarse</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex flex-1 items-center justify-center py-12 sm:py-20 px-4">
+<div class="w-full max-w-md space-y-8">
+<div>
+<h1 class="text-center text-text-light dark:text-text-dark text-4xl sm:text-5xl font-display font-bold leading-tight tracking-[-0.033em]">Iniciar Sesión</h1>
+<p class="mt-2 text-center text-subtle-light dark:text-subtle-dark">Bienvenido de nuevo. Accede a tu cuenta.</p>
+</div>
+<form action="#" class="mt-8 space-y-6" method="POST">
+<div class="space-y-4 rounded-md">
+<!-- Email Field -->
+<div>
+<label class="flex flex-col" for="email-address">
+<span class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">Email</span>
+<input autocomplete="email" class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 border border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark/50 focus:border-primary h-12 placeholder:text-subtle-light dark:placeholder:text-subtle-dark px-4 text-base font-normal leading-normal transition-shadow" id="email-address" name="email" placeholder="Introduce tu email" required="" type="email" value=""/>
+</label>
+</div>
+<!-- Password Field -->
+<div>
+<label class="flex flex-col" for="password">
+<span class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">Contraseña</span>
+<div class="relative flex w-full flex-1 items-stretch">
+<input autocomplete="current-password" class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 border border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark/50 focus:border-primary h-12 placeholder:text-subtle-light dark:placeholder:text-subtle-dark p-4 text-base font-normal leading-normal" id="password" name="password" placeholder="Introduce tu contraseña" required="" type="password" value=""/>
+<div class="absolute inset-y-0 right-0 pr-3 flex items-center text-subtle-light dark:text-subtle-dark cursor-pointer">
+<span class="material-symbols-outlined" data-icon="Eye" data-size="24px" data-weight="regular">visibility</span>
+</div>
+</div>
+</label>
+</div>
+</div>
+<div class="flex items-center justify-between flex-wrap gap-y-2">
+<!-- Remember Me Checkbox -->
+<div class="flex items-center">
+<label class="flex items-center gap-x-2 cursor-pointer">
+<input class="h-4 w-4 rounded border-border-light dark:border-border-dark border-2 bg-transparent text-primary checked:bg-primary checked:border-primary focus:ring-0 focus:ring-offset-0 focus:border-border-light dark:focus:border-border-dark focus:outline-none" style="--checkbox-tick-svg: url('data:image/svg+xml,%3csvg viewBox=%270 0 16 16%27 fill=%27rgb(23,21,17)%27 xmlns=%27http://www.w3.org/2000/svg%27%3e%3cpath d=%27M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z%27/%3e%3c/svg%3e');" type="checkbox"/>
+<span class="text-text-light dark:text-text-dark text-sm font-normal leading-normal">Recordarme</span>
+</label>
+</div>
+<div class="text-sm">
+<a class="font-medium text-subtle-light dark:text-subtle-dark hover:text-primary dark:hover:text-primary transition-colors" href="#">¿Olvidaste tu contraseña?</a>
+</div>
+</div>
+<div>
+<button class="group relative flex w-full justify-center rounded-lg border border-transparent bg-primary px-4 py-3 text-sm font-bold text-text-light shadow-sm shadow-primary/30 hover:shadow-lg hover:shadow-primary/40 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background-light dark:focus:ring-offset-background-dark transition-all" type="submit">
+                            Iniciar Sesión
+                        </button>
+</div>
+<div class="text-center text-sm text-subtle-light dark:text-subtle-dark">
+<p>¿No tienes una cuenta? <a class="font-bold text-primary hover:underline" href="#">Regístrate ahora</a></p>
+</div>
+</form>
+</div>
+</main>
+<!-- Footer -->
+<footer class="mt-auto bg-background-light dark:bg-background-dark">
+<div class="container mx-auto max-w-5xl">
+<div class="flex flex-col sm:flex-row items-center justify-between gap-4 border-t border-solid border-border-light dark:border-border-dark px-6 sm:px-10 py-5 text-sm text-subtle-light dark:text-subtle-dark">
+<p>© 2024 Proverbia AI. Todos los derechos reservados.</p>
+<div class="flex items-center gap-6">
+<a class="hover:text-primary dark:hover:text-primary transition-colors" href="#">Términos de Servicio</a>
+<a class="hover:text-primary dark:hover:text-primary transition-colors" href="#">Política de Privacidad</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body></html>

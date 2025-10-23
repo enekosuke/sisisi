@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Taller de Proverbios</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#df8f20", // Ocre
+                        "accent": "#6b7a5a", // Moss green
+                        "text-main": "#3a2e1d",
+                        "text-subtle": "#957850",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#211a11",
+                        "header-light": "#f0f0eb", // A lighter, serene background for the header
+                    },
+                    fontFamily: {
+                        "display": ["Newsreader", "serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    boxShadow: {
+                        'warm-lg': '0 10px 15px -3px rgba(223, 143, 32, 0.2), 0 4px 6px -4px rgba(223, 143, 32, 0.2)',
+                        'warm-xl': '0 20px 25px -5px rgba(223, 143, 32, 0.25), 0 8px 10px -6px rgba(223, 143, 32, 0.25)'
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        body {
+            background-image: url('data:image/svg+xml,%3Csvg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"%3E%3Cfilter id="noise" x="0" y="0" width="100%25" height="100%25"%3E%3CfeTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="4" stitchTiles="stitch"/%3E%3CfeColorMatrix type="saturate" values="0"/%3E%3C/filter%3E%3Crect width="100%25" height="100%25" filter="url(%23noise)" opacity="0.03"/%3E%3C/svg%3E');
+        }
+        .textarea-underline {
+            position: relative;
+        }
+        .textarea-underline::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background-color: #df8f20;transition: width 300ms cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .textarea-underline:focus-within::after {
+            width: 100%;
+        }
+        .material-symbols-outlined {
+          font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 40;
+        }
+        .zen-link-glow {
+            color: rgba(149, 120, 80, 0.4);transition: text-shadow 0.3s ease-in-out, color 0.3s ease-in-out;
+        }
+        .zen-link-glow:hover {
+            color: var(--primary);text-shadow: 0 0 8px rgba(223, 143, 32, 0.7), 0 0 12px rgba(223, 143, 32, 0.3);}
+        .header-texture {
+            background-image: url('data:image/svg+xml,%3Csvg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"%3E%3Cfilter id="noise" x="0" y="0" width="100%25" height="100%25"%3E%3CfeTurbulence type="fractalNoise" baseFrequency="0.6" numOctaves="3" stitchTiles="stitch"/%3E%3CfeColorMatrix type="saturate" values="0"/%3E%3C/filter%3E%3Crect width="100%25" height="100%25" filter="url(%23noise)" opacity="0.05"/%3E%3C/svg%3E');
+        }
+        .dark .zen-link-glow {
+            color: rgba(248, 247, 246, 0.3);}
+        .dark .zen-link-glow:hover {
+            color: #f8f7f6;text-shadow: 0 0 8px rgba(248, 247, 246, 0.5), 0 0 12px rgba(248, 247, 246, 0.2);}
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-main dark:text-background-light">
+<div class="relative flex min-h-screen w-full flex-col">
+<header class="sticky top-0 z-40 w-full border-b border-black/5 bg-header-light/90 dark:border-white/5 dark:bg-background-dark/90 backdrop-blur-sm header-texture">
+<div class="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+<a class="flex items-center" href="/">
+<span class="text-3xl font-display text-text-main dark:text-background-light" style="font-family: 'Newsreader', serif;">玄</span>
+<span class="sr-only">Zen Garden Home</span>
+</a>
+<nav class="flex items-center space-x-6">
+<a class="text-base font-medium zen-link-glow" href="/inicio">Inicio</a>
+<a class="text-base font-medium zen-link-glow" href="/crear">Crear</a>
+<button class="flex h-10 w-10 items-center justify-center rounded-full border border-transparent bg-text-subtle/20 text-text-subtle transition-colors duration-300 hover:border-primary hover:text-primary dark:bg-white/10 dark:text-gray-400 dark:hover:border-background-light dark:hover:text-background-light">
+<span class="material-symbols-outlined text-xl">person</span>
+<span class="sr-only">Profile</span>
+</button>
+<button class="flex h-10 w-10 items-center justify-center rounded-full text-text-subtle transition-colors duration-300 hover:text-primary dark:text-gray-400 dark:hover:text-background-light" id="theme-toggle">
+<span class="material-symbols-outlined text-xl light-mode-icon">light_mode</span>
+<span class="material-symbols-outlined text-xl dark-mode-icon hidden">dark_mode</span>
+<span class="sr-only">Toggle theme</span>
+</button>
+</nav>
+</div>
+</header>
+<div class="flex-grow">
+<main class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-20">
+<div class="grid grid-cols-1 lg:grid-cols-5 gap-8 xl:gap-12">
+<div class="lg:col-span-3 flex flex-col space-y-8">
+<div>
+<h1 class="text-4xl md:text-5xl font-semibold leading-tight tracking-tight text-text-main dark:text-background-light">¿Qué te inquieta, inspira o duele hoy?</h1>
+</div>
+<div class="textarea-underline">
+<textarea class="w-full resize-none border-0 border-b border-text-subtle/30 bg-transparent px-1 py-2 text-lg text-text-main dark:text-background-light placeholder-text-subtle/70 focus:border-b-primary/0 focus:ring-0" placeholder="Ej: cuando callas algo escondes…" rows="4"></textarea>
+</div>
+<div>
+<h2 class="text-lg font-medium text-text-main dark:text-background-light mb-4">Selecciona el tipo de refrán</h2>
+<div class="grid sm:grid-cols-3 gap-4">
+<label class="cursor-pointer rounded-lg border border-text-subtle/30 p-4 transition-all duration-300 has-[:checked]:border-primary has-[:checked]:ring-2 has-[:checked]:ring-primary/50 has-[:checked]:bg-primary/5 dark:has-[:checked]:bg-primary/10">
+<input class="sr-only" name="refran-type" type="radio" value="sencillo"/>
+<h3 class="font-bold text-text-main dark:text-background-light">Sencillo</h3>
+<p class="text-sm text-text-subtle dark:text-gray-400 mt-1">Claro y directo, sabiduría cotidiana.</p>
+</label>
+<label class="cursor-pointer rounded-lg border border-text-subtle/30 p-4 transition-all duration-300 has-[:checked]:border-primary has-[:checked]:ring-2 has-[:checked]:ring-primary/50 has-[:checked]:bg-primary/5 dark:has-[:checked]:bg-primary/10">
+<input checked="" class="sr-only" name="refran-type" type="radio" value="intermedio"/>
+<h3 class="font-bold text-text-main dark:text-background-light">Intermedio</h3>
+<p class="text-sm text-text-subtle dark:text-gray-400 mt-1">Equilibrio entre poesía y sabiduría.</p>
+</label>
+<label class="cursor-pointer rounded-lg border border-text-subtle/30 p-4 transition-all duration-300 has-[:checked]:border-primary has-[:checked]:ring-2 has-[:checked]:ring-primary/50 has-[:checked]:bg-primary/5 dark:has-[:checked]:bg-primary/10">
+<input class="sr-only" name="refran-type" type="radio" value="filosofico"/>
+<h3 class="font-bold text-text-main dark:text-background-light">Filosófico</h3>
+<p class="text-sm text-text-subtle dark:text-gray-400 mt-1">Profundo, complejo y metafórico.</p>
+</label>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row items-center gap-4 pt-4">
+<button class="w-full sm:w-auto flex-shrink-0 order-2 sm:order-1 rounded-lg h-12 px-6 bg-primary text-[#1b150e] text-base font-bold tracking-wide shadow-md shadow-primary/20 transition-all duration-300 ease-in-out hover:shadow-warm-lg hover:-translate-y-0.5">
+                                Generar refrán
+                            </button>
+<button class="order-1 sm:order-2 text-text-subtle dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors duration-300">
+                                Usar un ejemplo
+                            </button>
+</div>
+</div>
+<div class="lg:col-span-2 flex flex-col justify-center items-center p-6 bg-black/5 dark:bg-white/5 rounded-xl border border-black/10 dark:border-white/10 min-h-[400px] lg:min-h-0">
+<div class="text-center text-text-subtle space-y-4">
+<span class="material-symbols-outlined text-6xl">auto_awesome</span>
+<h2 class="text-2xl font-semibold">El Refrán Revelado</h2>
+<p>Tu sabiduría generada aparecerá aquí.</p>
+</div>
+<div class="hidden w-full flex-col items-center space-y-6">
+<div class="relative group">
+<div class="absolute -inset-2 bg-gradient-to-br from-[#4a3821] to-[#2c2111] rounded-lg opacity-80" style="box-shadow: 0 0 0 1px #5a4831, 0 8px 16px rgba(0,0,0,0.4);"></div>
+<div class="relative p-2 bg-background-light dark:bg-background-dark rounded-md">
+<img alt="Imagen simbólica del refrán" class="w-full h-auto object-cover rounded aspect-video transition-all duration-500 ease-in-out grayscale group-hover:grayscale-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJ-4Ed5WjiuNKT8VnMKGh-Pih7l9QQVrHVqG45rkko1vx41rWJHnk8NrSpkIBLRwzvmBie3zDiKoYnCHBzxYhKc2D9eGavuxWBxijDph_WAogkAV-qZIcyphTaNvMB6Os46NVlfLdIYLfsEJM1cNNvoL8lr3eq9rm0Mpzt1UUmTdvIpdH3ygewbuovWfRRSQLt8owYHcgg13Ao2wGqlZsYdpXsQSWfn2jpsxMwf1JisrGLiDR8fgzi5dlOHLpcWVUDRDGEp1b0tUs"/>
+</div>
+<button class="absolute top-4 right-4 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm p-2 rounded-full text-text-main dark:text-background-light hover:bg-primary hover:text-[#1b150e] transition-all duration-300 transform scale-0 group-hover:scale-100 ease-in-out">
+<span class="material-symbols-outlined">download</span>
+</button>
+</div>
+<div class="text-center">
+<p class="text-2xl italic text-text-main dark:text-background-light">"El silencio que guarda un secreto, es río que ahoga su propio cauce."</p>
+<p class="mt-4 text-text-subtle dark:text-gray-400">Significado: Ocultar una verdad importante consume por dentro a quien la calla, volviéndose una carga que erosiona el alma en soledad.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-4 pt-4">
+<button class="text-sm font-medium text-text-subtle hover:text-primary transition-colors">Guardar en mi biblioteca</button>
+<button class="text-sm font-medium text-text-subtle hover:text-primary transition-colors">Compartir</button>
+<button class="text-sm font-medium text-text-subtle hover:text-primary transition-colors">Generar otra versión</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+<script>
+    // Theme toggle functionality
+    const themeToggle = document.getElementById('theme-toggle');
+    const htmlElement = document.documentElement;
+    // Set initial theme based on localStorage or system preference
+    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    const currentTheme = localStorage.getItem('theme');
+    if (currentTheme === 'dark' || (!currentTheme && prefersDark)) {
+        htmlElement.classList.add('dark');
+        document.querySelector('.light-mode-icon').classList.add('hidden');
+        document.querySelector('.dark-mode-icon').classList.remove('hidden');
+    } else {
+        htmlElement.classList.remove('dark');
+        document.querySelector('.light-mode-icon').classList.remove('hidden');
+        document.querySelector('.dark-mode-icon').classList.add('hidden');
+    }
+    themeToggle.addEventListener('click', () => {
+        if (htmlElement.classList.contains('dark')) {
+            htmlElement.classList.remove('dark');
+            localStorage.setItem('theme', 'light');
+            document.querySelector('.light-mode-icon').classList.remove('hidden');
+            document.querySelector('.dark-mode-icon').classList.add('hidden');
+        } else {
+            htmlElement.classList.add('dark');
+            localStorage.setItem('theme', 'dark');
+            document.querySelector('.light-mode-icon').classList.add('hidden');
+            document.querySelector('.dark-mode-icon').classList.remove('hidden');
+        }
+    });
+</script>
+</body></html>

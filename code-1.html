@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Selección de Pasatiempo</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#df8f20",
+              "background-light": "#f8f7f6",
+              "background-dark": "#211a11",
+              "dark-text": "#1b150e",
+              "accent-ocre": "#df8f20","accent-moss-green": "#6B8E23",},
+            fontFamily: {
+              "display": ["Newsreader", "serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style type="text/tailwindcss">
+        .material-symbols-outlined {
+          font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 40;
+        }.hobby-icon {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 48;}
+        .minimalist-button {
+            transition: all 0.2s ease-in-out;
+            border: 1px solid transparent;box-shadow: none;}
+        .minimalist-button:hover {
+            transform: scale(1.02);box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);border-color: #df8f20;}
+        .minimalist-button.selected {
+            border-color: #6B8E23;box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        .text-dark-brown { color: #1b150e; }
+        .dark .text-dark-brown { color: #f8f7f6; }.artful-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));gap: 2rem;max-width: 1000px;margin-left: auto;
+            margin-right: auto;
+        }@media (min-width: 768px) {
+            .artful-grid {
+                grid-template-columns: repeat(3, 1fr);gap: 2.5rem 3rem;}
+            .artful-grid > :nth-child(even) {
+                margin-top: 1.5rem;}
+            .artful-grid > :nth-child(3n+1) {
+                margin-left: 0;
+            }
+            .artful-grid > :nth-child(3n+2) {
+                margin-left: 2rem;}
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-dark-brown">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<div class="px-4 sm:px-10 md:px-20 lg:px-40 flex flex-1 justify-center py-10 sm:py-20">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+<div class="flex flex-wrap justify-center text-center gap-3 p-4 mb-8">
+<div class="flex w-full flex-col items-center gap-2">
+<h1 class="text-dark-brown dark:text-background-light text-5xl md:text-6xl font-normal leading-tight tracking-[-0.033em]">¿Cuál es tu pasatiempo?</h1>
+<p class="text-[#957850] dark:text-gray-400 text-lg max-w-lg font-normal leading-relaxed opacity-80">Elige tu vocación creativa para personalizar tu experiencia.</p>
+</div>
+</div>
+<div class="artful-grid p-4 mt-8">
+<button class="minimalist-button flex flex-col gap-4 p-6 text-center bg-transparent rounded-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-background-light dark:focus:ring-offset-background-dark focus:ring-accent-ocre">
+<div class="flex h-24 w-24 items-center justify-center rounded-lg mx-auto">
+<span class="material-symbols-outlined hobby-icon text-7xl text-accent-ocre transition-transform duration-200 group-hover:scale-110">ink_pen</span>
+</div>
+<div>
+<p class="text-dark-brown dark:text-background-light text-xl font-medium leading-normal">Escritor/a</p>
+</div>
+</button>
+<button class="minimalist-button flex flex-col gap-4 p-6 text-center bg-transparent rounded-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-background-light dark:focus:ring-offset-background-dark focus:ring-accent-ocre">
+<div class="flex h-24 w-24 items-center justify-center rounded-lg mx-auto">
+<span class="material-symbols-outlined hobby-icon text-7xl text-accent-ocre transition-transform duration-200 group-hover:scale-110">book_2</span>
+</div>
+<div>
+<p class="text-dark-brown dark:text-background-light text-xl font-medium leading-normal">Lector/a</p>
+</div>
+</button>
+<button class="minimalist-button flex flex-col gap-4 p-6 text-center bg-transparent rounded-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-background-light dark:focus:ring-offset-background-dark focus:ring-accent-ocre">
+<div class="flex h-24 w-24 items-center justify-center rounded-lg mx-auto">
+<span class="material-symbols-outlined hobby-icon text-7xl text-accent-ocre transition-transform duration-200 group-hover:scale-110">flight</span>
+</div>
+<div>
+<p class="text-dark-brown dark:text-background-light text-xl font-medium leading-normal">Poeta</p>
+</div>
+</button>
+<button class="minimalist-button flex flex-col gap-4 p-6 text-center bg-transparent rounded-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-background-light dark:focus:ring-offset-background-dark focus:ring-accent-ocre">
+<div class="flex h-24 w-24 items-center justify-center rounded-lg mx-auto">
+<span class="material-symbols-outlined hobby-icon text-7xl text-accent-ocre transition-transform duration-200 group-hover:scale-110">lightbulb</span>
+</div>
+<div>
+<p class="text-dark-brown dark:text-background-light text-xl font-medium leading-normal">Filósofo/a</p>
+</div>
+</button>
+<button class="minimalist-button flex flex-col gap-4 p-6 text-center bg-transparent rounded-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-background-light dark:focus:ring-offset-background-dark focus:ring-accent-ocre">
+<div class="flex h-24 w-24 items-center justify-center rounded-lg mx-auto">
+<span class="material-symbols-outlined hobby-icon text-7xl text-accent-ocre transition-transform duration-200 group-hover:scale-110">menu_book</span>
+</div>
+<div>
+<p class="text-dark-brown dark:text-background-light text-xl font-medium leading-normal">Historiador/a</p>
+</div>
+</button>
+<button class="minimalist-button flex flex-col gap-4 p-6 text-center bg-transparent rounded-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-background-light dark:focus:ring-offset-background-dark focus:ring-accent-ocre">
+<div class="flex h-24 w-24 items-center justify-center rounded-lg mx-auto">
+<span class="material-symbols-outlined hobby-icon text-7xl text-accent-ocre transition-transform duration-200 group-hover:scale-110">theater_comedy</span>
+</div>
+<div>
+<p class="text-dark-brown dark:text-background-light text-xl font-medium leading-normal">Contador/a de historias</p>
+</div>
+</button>
+<button class="minimalist-button flex flex-col gap-4 p-6 text-center bg-transparent rounded-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-background-light dark:focus:ring-offset-background-dark focus:ring-accent-ocre">
+<div class="flex h-24 w-24 items-center justify-center rounded-lg mx-auto">
+<span class="material-symbols-outlined hobby-icon text-7xl text-accent-ocre transition-transform duration-200 group-hover:scale-110">palette</span>
+</div>
+<div>
+<p class="text-dark-brown dark:text-background-light text-xl font-medium leading-normal">Artista visual</p>
+</div>
+</button>
+<button class="minimalist-button flex flex-col gap-4 p-6 text-center bg-transparent rounded-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-background-light dark:focus:ring-offset-background-dark focus:ring-accent-ocre">
+<div class="flex h-24 w-24 items-center justify-center rounded-lg mx-auto">
+<span class="material-symbols-outlined hobby-icon text-7xl text-accent-ocre transition-transform duration-200 group-hover:scale-110">music_note</span>
+</div>
+<div>
+<p class="text-dark-brown dark:text-background-light text-xl font-medium leading-normal">Músico/a</p>
+</div>
+</button>
+<button class="minimalist-button flex flex-col gap-4 p-6 text-center bg-transparent rounded-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-background-light dark:focus:ring-offset-background-dark focus:ring-accent-ocre">
+<div class="flex h-24 w-24 items-center justify-center rounded-lg mx-auto">
+<span class="material-symbols-outlined hobby-icon text-7xl text-accent-ocre transition-transform duration-200 group-hover:scale-110">theater_comedy</span>
+</div>
+<div>
+<p class="text-dark-brown dark:text-background-light text-xl font-medium leading-normal">Dramaturgo/a</p>
+</div>
+</button>
+<button class="minimalist-button flex flex-col gap-4 p-6 text-center bg-transparent rounded-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-background-light dark:focus:ring-offset-background-dark focus:ring-accent-ocre">
+<div class="flex h-24 w-24 items-center justify-center rounded-lg mx-auto">
+<span class="material-symbols-outlined hobby-icon text-7xl text-accent-ocre transition-transform duration-200 group-hover:scale-110">lab_research</span>
+</div>
+<div>
+<p class="text-dark-brown dark:text-background-light text-xl font-medium leading-normal">Investigador/a</p>
+</div>
+</button>
+<button class="minimalist-button flex flex-col gap-4 p-6 text-center bg-transparent rounded-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-background-light dark:focus:ring-offset-background-dark focus:ring-accent-ocre">
+<div class="flex h-24 w-24 items-center justify-center rounded-lg mx-auto">
+<span class="material-symbols-outlined hobby-icon text-7xl text-accent-ocre transition-transform duration-200 group-hover:scale-110">travel_explore</span>
+</div>
+<div>
+<p class="text-dark-brown dark:text-background-light text-xl font-medium leading-normal">Viajero/a</p>
+</div>
+</button>
+<button class="minimalist-button flex flex-col gap-4 p-6 text-center bg-transparent rounded-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-background-light dark:focus:ring-offset-background-dark focus:ring-accent-ocre">
+<div class="flex h-24 w-24 items-center justify-center rounded-lg mx-auto">
+<span class="material-symbols-outlined hobby-icon text-7xl text-accent-ocre transition-transform duration-200 group-hover:scale-110">more_horiz</span>
+</div>
+<div>
+<p class="text-dark-brown dark:text-background-light text-xl font-medium leading-normal">Otro</p>
+</div>
+</button>
+</div>
+<div class="flex px-4 py-3 justify-center mt-16">
+<button class="flex min-w-[84px] w-full max-w-sm cursor-not-allowed items-center justify-center overflow-hidden rounded-lg h-14 px-8 bg-accent-ocre text-dark-brown text-lg font-bold leading-normal tracking-[0.015em] opacity-50 transition-all duration-200 hover:opacity-100 hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-background-light dark:focus:ring-offset-background-dark focus:ring-accent-ocre">
+<span class="truncate">Continuar</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+</body></html>

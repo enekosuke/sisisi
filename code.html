@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Proverbium AI - Transforma Palabras en Sabiduría</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&amp;family=Lora:wght@400;500&amp;family=Manrope:wght@400;700;800&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#df8f20",
+            "background-light": "#f8f7f6",
+            "background-dark": "#211a11",
+            "text-light": "#f8f7f6",
+            "text-dark": "#211a11",
+          },
+          fontFamily: {
+            "display": ["Manrope", "sans-serif"],
+            "heading": ["Cormorant Garamond", "serif"],
+            "body": ["Lora", "serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style type="text/tailwindcss">
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-body text-text-dark dark:text-text-light antialiased">
+<div class="relative flex min-h-screen w-full flex-col">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-50 w-full border-b border-primary/20 bg-background-light/80 px-4 py-3 backdrop-blur-sm dark:bg-background-dark/80 sm:px-10 md:px-20">
+<div class="mx-auto flex max-w-6xl items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="h-6 w-6 text-text-dark dark:text-text-light">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M42.4379 44C42.4379 44 36.0744 33.9038 41.1692 24C46.8624 12.9336 42.2078 4 42.2078 4L7.01134 4C7.01134 4 11.6577 12.932 5.96912 23.9969C0.876273 33.9029 7.27094 44 7.27094 44L42.4379 44Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="font-display text-lg font-bold tracking-tight">Proverbium AI</h2>
+</div>
+<div class="flex flex-1 items-center justify-end gap-4 md:gap-8">
+<nav class="hidden items-center gap-9 md:flex">
+<a class="font-display text-sm font-medium transition-colors hover:text-primary" href="#">Inicio</a>
+<a class="font-display text-sm font-medium transition-colors hover:text-primary" href="#">Crear</a>
+</nav>
+<div class="flex items-center gap-2">
+<button class="flex h-10 min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-primary/10 px-4 text-sm font-bold leading-normal tracking-[0.015em] text-text-dark transition-colors hover:bg-primary/20 dark:bg-primary/20 dark:text-text-light dark:hover:bg-primary/30">
+<span class="truncate font-display">Iniciar Sesión</span>
+</button>
+<button class="hidden h-10 min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-primary px-4 text-sm font-bold leading-normal tracking-[0.015em] text-text-dark transition-opacity hover:opacity-90 sm:flex">
+<span class="truncate font-display">Registrarse</span>
+</button>
+<button class="flex h-10 w-10 cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-primary/10 text-text-dark transition-colors hover:bg-primary/20 dark:bg-primary/20 dark:text-text-light dark:hover:bg-primary/30">
+<span class="material-symbols-outlined text-xl">light_mode</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<div class="flex flex-col items-center px-4 py-16 sm:px-10 md:px-20 md:py-24">
+<div class="flex max-w-5xl flex-col gap-16 md:gap-24">
+<!-- HeroSection -->
+<section class="w-full @container">
+<div class="@[480px]:p-4">
+<div class="flex min-h-[520px] flex-col items-center justify-center gap-6 rounded-xl bg-cover bg-center bg-no-repeat p-6 text-center shadow-lg" data-alt="Abstract background with warm, golden light flares resembling ancient wisdom" style='background-image: linear-gradient(rgba(33, 26, 17, 0.5) 0%, rgba(33, 26, 17, 0.8) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuCFlmB4bsAzwngqVyMW-kCY_TaGtVE2s4dGnQbufqPbXOQBl6FkpmMC0qXLp-k0ZOfYJD-CDB0sU_RP7XTCzD90B4RjqEJ-YqEcMrWyPFdq566IVBkb9M7i87McrSRxY4HONqh7ANkAWiKbPN2x_5KfQ6PZSXvWGr9s2_YxO-NGgs8KXLLgjR5lj4OjuevPyuf2GMuevaFDanXZcTd_dD4gmKxJDWZhchfnEa1Js8AQYDbhVp97-Lx3qOsgmfbThijHbzmiUW2hqXA");'>
+<div class="flex flex-col gap-4">
+<h1 class="font-heading text-4xl font-bold text-white md:text-6xl">Transforma tus palabras en sabiduría ancestral.</h1>
+<p class="font-body text-base text-gray-200 md:text-lg">Escribe una frase, y déjanos convertirla en un refrán con alma, significado y arte.</p>
+</div>
+<button class="group relative flex h-12 min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-primary px-6 text-base font-bold leading-normal tracking-[0.015em] text-text-dark shadow-md transition-all duration-300 hover:shadow-lg">
+<span class="truncate font-display">Crear mi refrán</span>
+<div class="absolute inset-0 h-full w-full -translate-x-full transform bg-gradient-to-r from-primary to-amber-400 transition-transform duration-500 group-hover:translate-x-0"></div>
+<span class="relative truncate font-display transition-colors">Crear mi refrán</span>
+</button>
+</div>
+</div>
+</section>
+<!-- How It Works Section -->
+<section class="flex w-full flex-col gap-6">
+<h2 class="font-heading text-3xl font-bold text-text-dark dark:text-text-light md:text-4xl">¿Cómo funciona?</h2>
+<div class="grid grid-cols-1 gap-4 md:grid-cols-3 md:gap-6">
+<div class="flex flex-1 flex-col gap-3 rounded-xl border border-primary/20 bg-white/50 p-6 dark:bg-white/5">
+<span class="material-symbols-outlined text-3xl text-primary">edit</span>
+<div class="flex flex-col gap-1">
+<h3 class="font-display text-lg font-bold">Escribe</h3>
+<p class="font-body text-sm text-amber-900 dark:text-amber-200">Introduce una frase cotidiana, un pensamiento o una idea que quieras explorar.</p>
+</div>
+</div>
+<div class="flex flex-1 flex-col gap-3 rounded-xl border border-primary/20 bg-white/50 p-6 dark:bg-white/5">
+<span class="material-symbols-outlined text-3xl text-primary">auto_awesome</span>
+<div class="flex flex-col gap-1">
+<h3 class="font-display text-lg font-bold">Transforma</h3>
+<p class="font-body text-sm text-amber-900 dark:text-amber-200">Nuestra IA analiza el significado profundo y genera un refrán original y poético.</p>
+</div>
+</div>
+<div class="flex flex-1 flex-col gap-3 rounded-xl border border-primary/20 bg-white/50 p-6 dark:bg-white/5">
+<span class="material-symbols-outlined text-3xl text-primary">auto_stories</span>
+<div class="flex flex-col gap-1">
+<h3 class="font-display text-lg font-bold">Descubre</h3>
+<p class="font-body text-sm text-amber-900 dark:text-amber-200">Recibe tu refrán único acompañado de una imagen simbólica que representa su esencia.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials Section -->
+<section class="flex w-full flex-col gap-6">
+<h2 class="font-heading text-3xl font-bold text-text-dark dark:text-text-light md:text-4xl">Lo que dicen nuestros sabios</h2>
+<div class="flex overflow-x-auto [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden">
+<div class="flex items-stretch gap-8 p-4">
+<div class="group flex min-w-64 flex-1 transform flex-col gap-4 rounded-lg text-center transition-transform duration-300 ease-in-out hover:scale-105">
+<div class="mx-auto h-28 w-28 rounded-full bg-cover bg-center" data-alt="Illustration of a thoughtful woman with glasses" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDVG6uePa9bCKq7Qkf-UZxogfGUrmHT3LrBJ0Q8DXGI-11x6y-0AOPD9EDIfF9Vcm9D5IhEgpQ7AyG8axi9cHgTC7cCM2q4eB6s8tpMeScV_izn_UeTxGwIw1hOV9aozMz9APFkL5G9fI2nbqqh4468Osv3QAWgvhpzDnMgy9azDqjyRrCQWWoVQXOYHrk0-DYeAElipOlgmlbGGhaLyOKYJD-yUyT0316L8hTIp0-YUh4kSzbyRjNWj-tjtCEqzY5lhT1YJYY8LPE");'></div>
+<div>
+<p class="font-display text-base font-medium">Elena, Escritora</p>
+<p class="font-body text-sm text-amber-900 dark:text-amber-200">"Una herramienta increíble para la inspiración. Convierte ideas simples en perlas de sabiduría que puedo usar en mis obras."</p>
+</div>
+</div>
+<div class="group flex min-w-64 flex-1 transform flex-col gap-4 rounded-lg text-center transition-transform duration-300 ease-in-out hover:scale-105">
+<div class="mx-auto h-28 w-28 rounded-full bg-cover bg-center" data-alt="Illustration of a bearded man contemplating" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDl1RzFSoH1aKeQGEgTLMqDPXB_29Lk0ctlt7oKGvoYEiP7UzZ7emy-ZooqODewbdy0loOLI9d-qUG7ef7-bg1xDszphQlvrqlVGfrGLnjl6b0Tzp1PF_NvTAJJGnTo9yynQRbMQqijWiAYtvKNjCcUPrmtlPd1Zh1zNy--COLTtuvjath4NqjfhnohFhfhjhnMu2lAq2BfYnO9icR9Gdn9jMZpacAGftMFeJ9e_Qa1zuoSozfFV39Kdylx2D5SkV1QtDrS0_D5YWo");'></div>
+<div>
+<p class="font-display text-base font-medium">Marco, Filósofo</p>
+<p class="font-body text-sm text-amber-900 dark:text-amber-200">"Fascinante ver cómo la tecnología puede interpretar el lenguaje a un nivel tan poético. Me ha dado mucho en qué pensar."</p>
+</div>
+</div>
+<div class="group flex min-w-64 flex-1 transform flex-col gap-4 rounded-lg text-center transition-transform duration-300 ease-in-out hover:scale-105">
+<div class="mx-auto h-28 w-28 rounded-full bg-cover bg-center" data-alt="Illustration of a creative woman with a paintbrush" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDI9Kp_9Pa-BKzmdeaYmfdRSrY3FB4fwdAlGVsu_YozAVpWoETFS1q6YI8dqiYw_oe4oBAk013rlSeWUI26nTHrwvyIIMWVniOI-Kg85aVgrTWeQtBquKIh1rgF2b3DqBRK2S1rFsAQ-MVSM_vWwKL5AsnIEyNVxzNDYJPRXcgr1F7wrJEZ5QVO1ksSiaA0IQqMqo4bRXieqI3WVmuo4BYj75c3D5AmsLMfz19FAkLVHAaAdAAntquLf7EYQ-SMAemO1GK8IlgzQrY");'></div>
+<div>
+<p class="font-display text-base font-medium">Sofía, Artista</p>
+<p class="font-body text-sm text-amber-900 dark:text-amber-200">"Las imágenes que genera la IA son tan evocadoras como los refranes. Una fusión perfecta de arte y palabra."</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA & Registration Section -->
+<section class="flex w-full flex-col items-center gap-8 rounded-xl bg-primary/5 p-8 text-center dark:bg-primary/10 md:p-12">
+<div class="flex flex-col gap-2">
+<h2 class="font-heading text-3xl font-bold text-text-dark dark:text-text-light md:text-4xl">¿Listo para descubrir tu refrán?</h2>
+<p class="font-body text-amber-900 dark:text-amber-200">Crea una cuenta para guardar tus creaciones o continúa como invitado.</p>
+</div>
+<div class="w-full max-w-sm space-y-4">
+<form class="space-y-4">
+<div>
+<label class="sr-only" for="email">Email</label>
+<input class="w-full rounded-lg border-primary/30 bg-background-light/50 px-4 py-2 font-display text-sm text-text-dark ring-primary focus:border-primary focus:ring-primary dark:border-primary/50 dark:bg-background-dark/50 dark:text-text-light" id="email" name="email" placeholder="tu.email@ejemplo.com" type="email"/>
+</div>
+<div>
+<label class="sr-only" for="password">Contraseña</label>
+<input class="w-full rounded-lg border-primary/30 bg-background-light/50 px-4 py-2 font-display text-sm text-text-dark ring-primary focus:border-primary focus:ring-primary dark:border-primary/50 dark:bg-background-dark/50 dark:text-text-light" id="password" name="password" placeholder="Contraseña" type="password"/>
+</div>
+<button class="flex h-12 w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-primary px-5 text-base font-bold leading-normal tracking-[0.015em] text-text-dark shadow-md transition-opacity hover:opacity-90" type="submit">
+<span class="truncate font-display">Crear mi cuenta</span>
+</button>
+</form>
+<a class="font-display text-sm text-amber-900 underline transition-colors hover:text-primary dark:text-amber-200 dark:hover:text-primary" href="#">Continuar sin cuenta</a>
+</div>
+</section>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-primary/20 px-4 py-6 sm:px-10 md:px-20">
+<div class="mx-auto flex max-w-6xl items-center justify-center text-center">
+<p class="font-display text-xs text-amber-900 dark:text-amber-200">© 2024 Proverbium AI. Todos los derechos reservados.</p>
+</div>
+</footer>
+</div>
+</body></html>
